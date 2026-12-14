@@ -91,3 +91,9 @@ Cloud infrastructure implementation and application prototyping were carried out
 ---
 
 Developed as part of my journey towards Cloud Engineering and DevOps.
+
+## 📄 Project Documentation
+
+The detailed AWS architecture and implementation report is available below.
+
+[View TalentFlow AI Project Report](./TalentFlow_AI_Week_11_Project_Report_Asuvathaman_K%20(1).docx.pdf)
