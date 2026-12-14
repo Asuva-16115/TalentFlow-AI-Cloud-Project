@@ -95,4 +95,54 @@ Developed as part of my journey towards Cloud Engineering and DevOps.
 📄 Project Documentation
 The detailed AWS architecture and implementation report is available below.
 
+## 📸 Project Implementation Gallery
+
+### 1. AWS Infrastructure
+
+**Auto Scaling Group**
+
+![Auto Scaling](./screenshots/auto-scaling-group.png)
+
+**Application Load Balancer**
+
+![Load Balancer](./screenshots/application-load-balancer.png)
+
+**EC2 Application Deployment**
+
+![EC2](./screenshots/ec2-application-deployment.png)
+
+### 2. Database and Serverless Architecture
+
+**Amazon RDS – MySQL**
+
+![RDS](./screenshots/rds-mysql-database.png)
+
+**AWS Lambda – Resume Processor**
+
+![Lambda](./screenshots/lambda-resume-processor.png)
+
+**Amazon SQS – Resume Queue**
+
+![SQS](./screenshots/sqs-resume-queue.png)
+
+**Amazon EventBridge**
+
+![EventBridge](./screenshots/eventbridge-rule.png)
+
+### 3. Monitoring and Containerization
+
+**AWS CloudTrail**
+
+![CloudTrail](./screenshots/cloudtrail-logging.png)
+
+**Docker Container Execution**
+
+![Docker](./screenshots/docker-container-execution.png)
+
+### 4. Application Preview
+
+**TalentFlow AI Login Page**
+
+![TalentFlow AI](./screenshots/talentflow-login-page.png)
+
 [View TalentFlow AI Project Report](./TalentFlow_AI_Week_11_Project_Report_Asuvathaman_K%20%281%29.docx.pdf)
